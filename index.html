@@ -467,7 +467,7 @@ const COMENTARIOS = [
   ['downsell',24,'Reinaldo E.','E ainda com a garantia, aí não tem desculpa'],
 ].map(([s,d,n,t])=>({t:SECOES[s]+d,n,txt:t})).sort((a,b)=>a.t-b.t);
 
-document.querySelectorAll('#cta,[data-checkout]').forEach(a=>a.href=CHECKOUT_URL);
+document.querySelectorAll('#cta,[data-checkout]').forEach(a=>a.href=CHECKOUT_URL+location.search); // repassa as UTMs do anúncio pro checkout
 
 // Comentários gerais: aparecem enquanto o vídeo está pausado ou ainda não começou
 const GERAIS = [
